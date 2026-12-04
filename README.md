@@ -34,7 +34,7 @@ I'm a Computer Science student interested in building things, exploring emerging
 ---
 [![](https://komarev.com/ghpvc/?username=Kanishkdotmp3&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
 
 
 *Per aspera ad astra.*
