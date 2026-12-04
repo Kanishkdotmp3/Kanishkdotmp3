@@ -2,7 +2,7 @@
 
 ### Student | Developer | Tech Enthusiast
 
-I'm a Computer Science student interested in building things, exploring emerging technologies, and turning ideas into real-world projects.
+I'm a Computer Science student interested in building things, exploring emerging technologies, and turning ideas into real-world projects.And i am very good at making lame puns
 
 -  Exploring software development and AI
 -  Experimenting with LLMs and AI-powered applications
